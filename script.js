@@ -102,7 +102,7 @@ sealBtn.addEventListener("click", function() {
     }
 
     capsuleStatus.textContent =
-        "✦ TIME CAPSULE SEALED! Your message is saved in this browser for your future journey.";
+        "✦ TIME CAPSULE SEALED! Your message is saved in this browser. Reload this page to see it again.";
 
     capsuleStatus.style.color = "#55e7ff";
 
